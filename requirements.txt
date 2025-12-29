@@ -1,0 +1,30 @@
+# PDF Processing
+PyPDF2>=3.0.0
+pdfplumber>=0.10.0
+
+# NLP Processing
+spacy>=3.7.0
+nltk>=3.8.0
+
+# LLM Integration
+transformers>=4.35.0
+torch>=2.1.0
+accelerate>=0.25.0
+bitsandbytes>=0.41.0  # For quantization
+sentencepiece>=0.1.99
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+typing-extensions>=4.8.0
+
+# Note: python-dotenv is required for loading .env file with API keys
+
+# Optional: For better PDF extraction
+pymupdf>=1.23.0
+
+# Embedding & Vector Storage (for change detection)
+pinecone-client>=3.0.0
+openai>=1.0.0  # For embeddings (text-embedding-3-small)
+
+

@@ -1,0 +1,15 @@
+# Additional requirements for model testing
+# Install with: pip3 install -r test_requirements.txt
+
+# For API-based testing
+requests>=2.31.0
+
+# For Qwen API (DashScope)
+dashscope>=1.17.0
+
+# Note: openai package not needed - we use requests directly for API calls
+
+# For local model testing (if not using API)
+# transformers>=4.35.0  # Already in main requirements
+# torch>=2.1.0  # Already in main requirements
+
